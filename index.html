@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bake & Fresh - Fresh Bakery</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Bake <span>&</span> Fresh</h1>
+  <nav><a href="#menu">Menu</a><a href="#about">About Us</a><a href="#contact">Contact</a></nav>
+</header>
+
+<div class="hero">
+  <h2>🥐 Freshly Baked, Every Morning 🍰</h2>
+  <p>Pizza, burgers, biscuits, cakes and pastries - everything fresh!</p>
+  <a class="btn" href="#menu">View Menu</a>
+</div>
+
+<section id="menu">
+  <h3>Our Menu</h3>
+  <div class="filters" id="filters"></div>
+  <div class="grid" id="menuGrid"></div>
+</section>
+
+<section id="about" class="about">
+  <h3>About Us</h3>
+  <p id="aboutText"></p>
+</section>
+
+<section id="contact" class="contact">
+  <h3>Order & Contact</h3>
+  <p style="margin-bottom:16px">To order, message us directly on WhatsApp.</p>
+  <a class="btn" id="waMain" href="#" target="_blank">💬 Order on WhatsApp</a>
+  <p style="margin-top:20px">📍 <span id="addrText"></span><br>🕘 <span id="hoursText"></span></p>
+</section>
+
+<footer id="footer"><div>© Bake & Fresh. All rights reserved.</div><button id="ownerBtn">🔧 Owner login</button></footer>
+
+<a class="wa-float" id="waFloat" href="#" target="_blank" title="WhatsApp">💬</a>
+
+<!-- ====== MENU DATA: you can edit items here, or use the Owner Panel on the page ====== -->
+<script id="menu-data" type="application/json">
+[
+{"category":"Pizza","emoji":"🍕","name":"Cheese Pizza","desc":"Loaded with cheese","price":150},
+{"category":"Pizza","emoji":"🍕","name":"Veg Loaded Pizza","desc":"With fresh vegetables","price":200},
+{"category":"Burger","emoji":"🍔","name":"Veg Burger","desc":"Crispy patty and sauce","price":70},
+{"category":"Burger","emoji":"🍔","name":"Cheese Burger","desc":"Extra cheese slice","price":90},
+{"category":"Biscuits","emoji":"🍪","name":"Butter Biscuits","desc":"Crunchy homestyle, per 250 g","price":120},
+{"category":"Biscuits","emoji":"🍪","name":"Choco Chip Cookies","desc":"Packed with chocolate chips","price":150},
+{"category":"Cakes","emoji":"🎂","name":"Chocolate Cake","desc":"Half kg","price":450},
+{"category":"Cakes","emoji":"🎂","name":"Black Forest Cake","desc":"Half kg","price":500},
+{"category":"Pastries","emoji":"🍰","name":"Chocolate Pastry","desc":"One piece","price":60},
+{"category":"Pastries","emoji":"🍰","name":"Pineapple Pastry","desc":"One piece","price":55},
+{"category":"Bread","emoji":"🍞","name":"Milk Bread","desc":"Soft sliced loaf","price":40},
+{"category":"Bread","emoji":"🥖","name":"Garlic Bread","desc":"Buttery and crispy","price":90},
+{"category":"Snacks","emoji":"🥟","name":"Veg Puff","desc":"Flaky and hot","price":25},
+{"category":"Snacks","emoji":"🥪","name":"Veg Sandwich","desc":"Grilled with chutney","price":60},
+{"category":"Desserts","emoji":"🍩","name":"Chocolate Donut","desc":"Soft and glazed","price":50},
+{"category":"Desserts","emoji":"🍫","name":"Brownie","desc":"Fudgy and rich","price":80},
+{"category":"Desserts","emoji":"🧁","name":"Cupcake","desc":"Creamy frosting","price":40}
+]
+</script>
+
+<script id="site-data" type="application/json">
+{"about":"Welcome to Bake & Fresh, your neighbourhood bakery in Muradnagar. Every day we bake pizzas, burgers, biscuits, cakes and pastries fresh, with good ingredients and a lot of care. Whether it's a quick snack, a tea-time treat or a cake for a celebration, we make it just for you. Message us on WhatsApp and we'll take care of the rest.","address":"Chhoti Masjid, Zeba Bagh, Muradnagar","hours":"Open: 8 AM to 9 PM","contacts":[{"name":"Bake & Fresh","number":"916303332534"}]}
+</script>
+
+<script src="script.js"></script>
+</body>
+</html>
